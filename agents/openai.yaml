@@ -1,0 +1,7 @@
+interface:
+  display_name: "My Bug Dev"
+  short_description: "先收集材料，用大白话诊断bug，确认后再修。"
+  default_prompt: "Use $my-bug-dev to diagnose this bug first, explain it simply in Chinese, and wait for confirmation before fixing."
+
+policy:
+  allow_implicit_invocation: true
